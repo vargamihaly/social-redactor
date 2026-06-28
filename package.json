@@ -1,0 +1,22 @@
+{
+  "name": "facebook-comment-cleaner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "login": "node scripts/delete-facebook-comments.mjs --login-only",
+    "dry-run": "node scripts/delete-facebook-comments.mjs",
+    "dry-run:2025": "node scripts/delete-facebook-comments.mjs --from=2025-12 --to=2025-01 --by-month",
+    "dry-run:group-posts": "node scripts/delete-facebook-comments.mjs --category=group-posts --by-month",
+    "dry-run:group-posts:2025": "node scripts/delete-facebook-comments.mjs --category=group-posts --from=2025-12 --to=2025-01 --by-month",
+    "dry-run:years": "node scripts/delete-facebook-comments.mjs --by-year",
+    "dry-run:months": "node scripts/delete-facebook-comments.mjs --by-month",
+    "manual": "node scripts/delete-facebook-comments.mjs --manual",
+    "delete": "node scripts/delete-facebook-comments.mjs --delete",
+    "delete:group-posts": "node scripts/delete-facebook-comments.mjs --category=group-posts --by-month --delete",
+    "install:browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.49.1"
+  }
+}

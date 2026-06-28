@@ -1,0 +1,4 @@
+node_modules/
+.facebook-profile/
+reports/
+*.log
